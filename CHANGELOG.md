@@ -2,12 +2,16 @@
 
 Releases are also on [GitHub](https://github.com/hyperwatch/useragent/releases). Versions before 4.0.0 have no entry: see the git history.
 
-## Unreleased
+## 4.2.0 (2026-11-30)
 
 The parser no longer depends on Node.js or lodash, so it can be bundled for the browser.
 
-- `lodash` is no longer a dependency (only a development one, for the tests).
-- The `HYPERWATCH_USERAGENT_STORE` environment variable is gone: `parse()` no longer records user agents to `data/store/`.
+### Browser-friendly ([#235](https://github.com/hyperwatch/useragent/pull/235))
+
+- `lodash` is no longer a dependency: `debug` is the only one left, and it works in browsers (enable it with `localStorage.debug = 'hyperwatch:useragent'`).
+- The `HYPERWATCH_USERAGENT_STORE` environment variable is gone: `parse()` no longer records the user agents it sees to `data/store/`. Recording them moves to Hyperwatch ([hyperwatch/hyperwatch#794](https://github.com/hyperwatch/hyperwatch/issues/794)).
+
+Parsing and the API are unchanged.
 
 ## 4.1.1 (2026-11-16)
 
