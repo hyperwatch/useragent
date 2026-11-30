@@ -3,7 +3,6 @@ import debug from 'debug';
 import { processFamily } from './mapping';
 import * as preparser from './preparser';
 import regexes from './regexes';
-import store from './store';
 import type * as types from './types';
 import { replaceMatches } from './utils';
 
@@ -343,10 +342,6 @@ export function parse(
 
   if (userAgent && userAgent.length > 1000) {
     userAgent = userAgent.substring(0, 1000);
-  }
-
-  if (process.env.HYPERWATCH_USERAGENT_STORE) {
-    store(userAgent);
   }
 
   // Remove known artefacts

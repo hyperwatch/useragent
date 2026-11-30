@@ -1,5 +1,3 @@
-const { mapValues } = require('lodash');
-
 const coreRegexes = require('./core');
 const extraRegexes = require('./extra');
 const firstRegexes = require('./first');
@@ -18,5 +16,10 @@ module.exports = {
   uapCoreOs: uapCoreOsRegexes.map(compileRegex),
   extra: extraRegexes.map(compileRegex),
   first: firstRegexes.map(compileRegex),
-  core: mapValues(coreRegexes, (regexes) => regexes.map(compileRegex)),
+  core: Object.fromEntries(
+    Object.entries(coreRegexes).map(([key, regexes]) => [
+      key,
+      regexes.map(compileRegex),
+    ])
+  ),
 };
