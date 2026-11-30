@@ -1,7 +1,3 @@
-export function alphabeticalSort(a: string, b: string): number {
-  return a.toLowerCase().localeCompare(b.toLowerCase());
-}
-
 export function average(nums: number[]): number {
   return nums.reduce((a, b) => a + b) / nums.length;
 }

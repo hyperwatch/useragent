@@ -2,6 +2,13 @@
 
 Releases are also on [GitHub](https://github.com/hyperwatch/useragent/releases). Versions before 4.0.0 have no entry: see the git history.
 
+## Unreleased
+
+The parser no longer depends on Node.js or lodash, so it can be bundled for the browser.
+
+- `lodash` is no longer a dependency (only a development one, for the tests).
+- The `HYPERWATCH_USERAGENT_STORE` environment variable is gone: `parse()` no longer records user agents to `data/store/`.
+
 ## 4.1.1 (2026-11-16)
 
 The library is written in TypeScript. Nothing changes for users.
