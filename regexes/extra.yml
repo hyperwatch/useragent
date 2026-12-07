@@ -65,4 +65,8 @@ user_agent_parsers:
 
   - regex: '(WordPress\.com mShots)'
 
+  # Example: YahooMailProxy; https://senders.yahooinc.com/mail-proxy-servers
+  # (UAP Core only knows the older help.yahoo.com address)
+  - regex: '^(YahooMailProxy); https?://'
+
   - regex: '^(ZhihuHybrid)'
