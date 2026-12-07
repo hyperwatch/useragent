@@ -88,5 +88,15 @@
       "patch": null,
       "patch_minor": null
     }
+  ],
+  [
+    "YahooMailProxy; https://senders.yahooinc.com/mail-proxy-servers",
+    {
+      "family": "YahooMailProxy",
+      "major": null,
+      "minor": null,
+      "patch": null,
+      "patch_minor": null
+    }
   ]
 ]
