@@ -305,6 +305,9 @@ mozilla5_compatible_url:
 
   - regex: 'compatible; (\w+[\w \-\.]{0,50}\w+)\/?v?(\d+)?\.?(\d+)?\.?(\d+)? \([\w \-\.]{0,50}\); ?\+?https?:\/\/[A-Za-z0-9\-\.\/]{0,50}'
 
+  # Example: Mozilla/5.0 (compatible; Qwantbot/1.0_12345; +https://help.qwant.com/bot/)
+  - regex: 'compatible; ([\w]+[\w \-\.]{0,50})\/v?(\d+)(?:\.(\d+))?(?:\.(\d+))?_\d+; \+?https?:\/\/[A-Za-z0-9\-\.\/]{0,50}'
+
   # Example: Mozilla/5.0 (compatible; +http://tweetedtimes.com)
   - regex: '\+https?:\/\/([\w]+[\w \-\.]{0,50})'
 
