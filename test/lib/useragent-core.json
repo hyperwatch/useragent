@@ -1138,5 +1138,55 @@
       "patch": "4348",
       "patch_minor": "2"
     }
+  ],
+  [
+    "Mozilla/5.0 (compatible; Qwantbot/1.0_12345; +https://help.qwant.com/bot/)",
+    {
+      "family": "Qwantbot",
+      "major": "1",
+      "minor": "0",
+      "patch": null,
+      "patch_minor": null
+    }
+  ],
+  [
+    "Mozilla/5.0 (compatible; ExampleBot/2.4.6_789; +https://example.test/bot/)",
+    {
+      "family": "ExampleBot",
+      "major": "2",
+      "minor": "4",
+      "patch": "6",
+      "patch_minor": null
+    }
+  ],
+  [
+    "Mozilla/5.0 (compatible; ExampleBot/2_789; +https://example.test/bot/)",
+    {
+      "family": "ExampleBot",
+      "major": "2",
+      "minor": null,
+      "patch": null,
+      "patch_minor": null
+    }
+  ],
+  [
+    "Mozilla/5.0 (compatible; Qwantbot/1.0; +https://help.qwant.com/bot/)",
+    {
+      "family": "Qwantbot",
+      "major": "1",
+      "minor": "0",
+      "patch": null,
+      "patch_minor": null
+    }
+  ],
+  [
+    "Mozilla/5.0 (compatible; ExampleBot/2.4_build; +https://example.test/bot/)",
+    {
+      "family": "example.test",
+      "major": null,
+      "minor": null,
+      "patch": null,
+      "patch_minor": null
+    }
   ]
 ]
